@@ -1,0 +1,13 @@
+{
+  "name": "vtt-kiem-tra-truc-tuyen-edu-pro",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Nền tảng Giao bài tập & Thi trực tuyến chuẩn Bộ GD&ĐT tích hợp AI Chuyên gia Số hóa Khảo thí & Cài điểm thủ công",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}

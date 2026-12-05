@@ -1,0 +1,11 @@
+name = "vtt-kiem-tra-truc-tuyen-edu-pro"
+main = "worker.js"
+compatibility_date = "2026-04-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Bỏ dấu # bên dưới nếu Thầy/Cô muốn bật Cloudflare Workers AI miễn phí trực tiếp trên Worker:
+# [ai]
+# binding = "AI"
